@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MPS.BR | Apresentação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="presentation" aria-live="polite">
+    <div class="progress" aria-hidden="true">
+      <span id="progressBar"></span>
+    </div>
+
+    <section class="slide active title-slide" data-kicker="Engenharia de Software">
+      <div class="brand-row">
+        <span class="mark">MPS.BR</span>
+        <span>Melhoria de Processo do Software Brasileiro</span>
+      </div>
+      <div class="title-grid">
+        <div>
+          <p class="eyebrow">Modelo de qualidade para processos de software</p>
+          <h1>Como o MPS.BR ajuda empresas a evoluírem com qualidade, controle e melhoria contínua</h1>
+          <p class="lead">Uma visão didática sobre finalidade, estrutura, níveis de maturidade, benefícios e aplicação prática do modelo brasileiro.</p>
+        </div>
+        <div class="hero-diagram" aria-label="Escada de maturidade do MPS.BR">
+          <span>A</span>
+          <span>B</span>
+          <span>C</span>
+          <span>D</span>
+          <span>E</span>
+          <span>F</span>
+          <span>G</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide simulation-slide" data-kicker="Dinâmica">
+      <div class="simulation-header">
+        <div>
+          <p class="eyebrow">Exemplo participativo</p>
+          <h2>Ajude a empresa AELR a subir de nível</h2>
+          <p>A cada clique, observe como os problemas diminuem e os processos ficam mais maduros.</p>
+        </div>
+        <div class="company-status">
+          <span>Nível atual</span>
+          <strong id="simLevel">G</strong>
+          <small id="simLevelName">Parcialmente Gerenciado</small>
+        </div>
+      </div>
+
+      <div class="simulation-board">
+        <div class="company-card">
+          <h3 id="simTitle">Projetos começam a ser controlados</h3>
+          <p id="simStory">A AELR ainda trabalha de forma simples, mas já começa a planejar projetos, acompanhar prazos e registrar requisitos dos clientes.</p>
+          <div class="sim-actions">
+            <button id="evolveBtn" type="button">Evoluir nível</button>
+            <button id="resetSimBtn" type="button">Reiniciar</button>
+          </div>
+        </div>
+
+        <div class="evidence-card">
+          <h3>Na prática, aparece assim</h3>
+          <ul id="simEvidence">
+            <li>Cronograma básico do projeto.</li>
+            <li>Lista de requisitos revisada com o cliente.</li>
+            <li>Acompanhamento do que foi planejado.</li>
+          </ul>
+        </div>
+
+        <div class="health-card">
+          <h3>Indicadores da empresa</h3>
+          <div class="health-row">
+            <span>Organização</span>
+            <div class="health-track"><span id="healthOrg"></span></div>
+          </div>
+          <div class="health-row">
+            <span>Qualidade</span>
+            <div class="health-track"><span id="healthQuality"></span></div>
+          </div>
+          <div class="health-row">
+            <span>Previsibilidade</span>
+            <div class="health-track"><span id="healthPredictability"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sim-ladder" aria-label="Progresso da simulação">
+        <button class="sim-step active" type="button" data-level-index="0">G</button>
+        <button class="sim-step" type="button" data-level-index="1">F</button>
+        <button class="sim-step" type="button" data-level-index="2">E</button>
+        <button class="sim-step" type="button" data-level-index="3">D</button>
+        <button class="sim-step" type="button" data-level-index="4">C</button>
+        <button class="sim-step" type="button" data-level-index="5">B</button>
+        <button class="sim-step" type="button" data-level-index="6">A</button>
+      </div>
+    </section>
+
+    <section class="slide" data-kicker="Contexto">
+      <div class="two-column">
+        <div>
+          <p class="eyebrow">O que é</p>
+          <h2>Um modelo brasileiro para melhorar processos de software</h2>
+          <p>O MPS.BR foi criado para apoiar organizações na melhoria dos processos de desenvolvimento, manutenção e gerenciamento de software.</p>
+          <p>Desenvolvido pela SOFTEX, ele oferece uma alternativa mais acessível a modelos internacionais de maturidade, especialmente para micro, pequenas e médias empresas brasileiras.</p>
+        </div>
+        <figure class="visual-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Small_World_Social_Teamwork.JPG" alt="Equipe colaborando em um escritório">
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide" data-kicker="Finalidade">
+      <p class="eyebrow">Por que usar</p>
+      <h2>O objetivo é tornar o desenvolvimento mais organizado e previsível</h2>
+      <div class="metric-layout">
+        <div class="metric-grid compact">
+          <article>
+            <span>01</span>
+            <h3>Qualidade</h3>
+            <p>Produtos mais confiáveis e menos falhas chegando ao cliente.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Produtividade</h3>
+            <p>Menos desperdício, menos retrabalho e mais clareza na execução.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Competitividade</h3>
+            <p>Processos maduros ajudam a empresa a competir melhor.</p>
+          </article>
+        </div>
+        <figure class="visual-card no-frame">
+          <img src="https://artia.com/wp-content/uploads/2023/12/1.png" alt="Exemplo de quadro Kanban com tarefas organizadas por etapa">
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide" data-kicker="Estrutura">
+      <p class="eyebrow">Composição do programa</p>
+      <h2>O MPS.BR é sustentado por três elementos principais</h2>
+      <div class="pillars">
+        <article>
+          <div class="pillar-number">MR</div>
+          <h3>Modelo de Referência</h3>
+          <p>Define processos, resultados esperados e níveis de maturidade.</p>
+        </article>
+        <article>
+          <div class="pillar-number">MA</div>
+          <h3>Método de Avaliação</h3>
+          <p>Estabelece critérios para avaliar a aderência da organização ao modelo.</p>
+        </article>
+        <article>
+          <div class="pillar-number">MN</div>
+          <h3>Modelo de Negócio</h3>
+          <p>Organiza regras de implementação, treinamento, certificação e manutenção.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide ladder-slide" data-kicker="Maturidade">
+      <div>
+        <p class="eyebrow">Evolução gradual</p>
+        <h2>Sete níveis permitem avançar passo a passo</h2>
+        <p>Ao contrário de modelos com menos estágios, o MPS.BR divide a evolução em sete níveis, tornando a implementação mais compatível com a realidade de empresas brasileiras.</p>
+      </div>
+      <ol class="maturity-ladder" aria-label="Níveis de maturidade do MPS.BR">
+        <li><span>A</span>Em Otimização</li>
+        <li><span>B</span>Gerenciado Quantitativamente</li>
+        <li><span>C</span>Definido</li>
+        <li><span>D</span>Largamente Definido</li>
+        <li><span>E</span>Parcialmente Definido</li>
+        <li><span>F</span>Gerenciado</li>
+        <li><span>G</span>Parcialmente Gerenciado</li>
+      </ol>
+    </section>
+
+    <section class="slide" data-kicker="Referências">
+      <div class="two-column align-center">
+        <div>
+          <p class="eyebrow">Alinhamento</p>
+          <h2>O modelo conversa com padrões internacionais</h2>
+          <p>O MPS.BR é alinhado a normas e modelos como ISO/IEC 12207, ISO/IEC 15504 e CMMI.</p>
+          <p>Sua vantagem está em adaptar essas boas práticas à realidade econômica e operacional das organizações brasileiras.</p>
+        </div>
+        <div class="standards-stack">
+          <span>ISO/IEC 12207</span>
+          <span>ISO/IEC 15504</span>
+          <span>CMMI</span>
+          <span>SOFTEX</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-kicker="Impacto">
+      <p class="eyebrow">Benefícios</p>
+      <h2>O ganho aparece no produto, na equipe e na gestão</h2>
+      <div class="benefit-layout">
+        <div class="benefits-grid compact-benefits">
+          <span>Qualidade de software</span>
+          <span>Menos retrabalho</span>
+          <span>Maior produtividade</span>
+          <span>Melhor controle</span>
+          <span>Previsibilidade</span>
+          <span>Padronização</span>
+        </div>
+        <figure class="visual-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Coding_workstation_%28Unsplash%29.jpg" alt="Estação de trabalho com telas exibindo código">
+        </figure>
+      </div>
+    </section>
+
+    <section class="slide" data-kicker="Leitura prática">
+      <p class="eyebrow">Como entender o modelo</p>
+      <h2>O MPS.BR não é só certificação: é uma rota de amadurecimento</h2>
+      <div class="process-flow">
+        <article>
+          <span>1</span>
+          <h3>Organizar</h3>
+          <p>Entender como projetos, requisitos e entregas são gerenciados hoje.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>Padronizar</h3>
+          <p>Definir processos comuns para reduzir variação e dependência individual.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>Medir</h3>
+          <p>Usar dados para controlar desempenho, riscos e resultados.</p>
+        </article>
+        <article>
+          <span>4</span>
+          <h3>Melhorar</h3>
+          <p>Aplicar melhoria contínua com base em evidências.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide closing-slide" data-kicker="Síntese">
+      <p class="eyebrow">Conclusão</p>
+      <h2>Adotar o MPS.BR demonstra compromisso com qualidade e melhoria contínua</h2>
+      <p>Com suas práticas, a empresa desenvolve software de forma mais eficiente, organizada e alinhada às melhores práticas da Engenharia de Software.</p>
+      <div class="closing-line">
+        <span>Processos melhores</span>
+        <span>Produtos mais confiáveis</span>
+        <span>Clientes mais satisfeitos</span>
+      </div>
+    </section>
+
+    <nav class="controls" aria-label="Controles da apresentação">
+      <button id="prevBtn" type="button" aria-label="Slide anterior">‹</button>
+      <span id="slideCounter">1 / 10</span>
+      <button id="nextBtn" type="button" aria-label="Próximo slide">›</button>
+      <button id="fullscreenBtn" type="button">Tela cheia</button>
+    </nav>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
